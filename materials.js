@@ -526,6 +526,10 @@ const materials = {
 				"img": "materials/season14/highgarden-chainmail.png",
 				"Original-name": "Highgarden Chainmail"
 			},
+			"red-wreathed-embroidery": {
+				"img": "materials/season14/red-wreathed-embroidery.png",
+				"Original-name": "Red Wreathed Embroidery"
+			},
 			"stitched-pelt": {
 				"img": "materials/season14/stitched-pelt.png",
 				"Original-name": "Stitched Pelt"
