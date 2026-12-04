@@ -958,6 +958,324 @@ const season14 = {
 			]
 		},
 		{
+			"setName": "Red Wreathed Royal's",
+			"setMat": "Red Wreathed Embroidery",
+			"products": [
+			  {
+				"name": "Dragonwing Helm",
+				"level": 5,
+				"materials": {
+				  "red-wreathed-embroidery": 10,
+				  "dragonglass": 10,
+				  "black-iron": 10
+				},
+				"img": "item/season14/red-wreathed-royals/head.png"
+			  },
+			  {
+				"name": "Sigiled Doublet",
+				"level": 5,
+				"materials": {
+				  "red-wreathed-embroidery": 10,
+				  "silk": 10,
+				  "kingswood-oak": 10
+				},
+				"img": "item/season14/red-wreathed-royals/chest.png"
+			  },
+			  {
+				"name": "Silvered Belt",
+				"level": 5,
+				"materials": {
+				  "red-wreathed-embroidery": 10,
+				  "milk-of-the-poppy": 10,
+				  "leather-straps": 10
+				},
+				"img": "item/season14/red-wreathed-royals/pants.png"
+			  },
+			  {
+				"name": "Leather Boots",
+				"level": 5,
+				"materials": {
+				  "red-wreathed-embroidery": 10,
+				  "wildfire": 10,
+				  "weirwood": 10
+				},
+				"img": "item/season14/red-wreathed-royals/boots.png"
+			  },
+			  {
+				"name": "Silver Signet",
+				"level": 5,
+				"materials": {
+				  "red-wreathed-embroidery": 10,
+				  "goldenheart-wood": 10,
+				  "hide": 10
+				},
+				"img": "item/season14/red-wreathed-royals/ring.png"
+			  },
+			  {
+				"name": "Valyrian Sword",
+				"level": 5,
+				"materials": {
+				  "red-wreathed-embroidery": 10,
+				  "copper-bar": 10,
+				  "ironwood": 10
+				},
+				"img": "item/season14/red-wreathed-royals/weapon.png"
+			  },
+			  {
+				"name": "Dragonwing Helm",
+				"level": 10,
+				"materials": {
+				  "red-wreathed-embroidery": 20,
+				  "dragonglass": 20,
+				  "black-iron": 20
+				},
+				"img": "item/season14/red-wreathed-royals/head.png"
+			  },
+			  {
+				"name": "Sigiled Doublet",
+				"level": 10,
+				"materials": {
+				  "red-wreathed-embroidery": 20,
+				  "silk": 20,
+				  "kingswood-oak": 20
+				},
+				"img": "item/season14/red-wreathed-royals/chest.png"
+			  },
+			  {
+				"name": "Silvered Belt",
+				"level": 10,
+				"materials": {
+				  "red-wreathed-embroidery": 20,
+				  "milk-of-the-poppy": 20,
+				  "leather-straps": 20
+				},
+				"img": "item/season14/red-wreathed-royals/pants.png"
+			  },
+			  {
+				"name": "Leather Boots",
+				"level": 10,
+				"materials": {
+				  "red-wreathed-embroidery": 20,
+				  "wildfire": 20,
+				  "weirwood": 20
+				},
+				"img": "item/season14/red-wreathed-royals/boots.png"
+			  },
+			  {
+				"name": "Silver Signet",
+				"level": 10,
+				"materials": {
+				  "red-wreathed-embroidery": 20,
+				  "goldenheart-wood": 20,
+				  "hide": 20
+				},
+				"img": "item/season14/red-wreathed-royals/ring.png"
+			  },
+			  {
+				"name": "Valyrian Sword",
+				"level": 10,
+				"materials": {
+				  "red-wreathed-embroidery": 20,
+				  "copper-bar": 20,
+				  "ironwood": 20
+				},
+				"img": "item/season14/red-wreathed-royals/weapon.png"
+			  },
+			  {
+				"name": "Dragonwing Helm",
+				"level": 15,
+				"materials": {
+				  "red-wreathed-embroidery": 120,
+				  "dragonglass": 120,
+				  "black-iron": 120
+				},
+				"img": "item/season14/red-wreathed-royals/head.png"
+			  },
+			  {
+				"name": "Sigiled Doublet",
+				"level": 15,
+				"materials": {
+				  "red-wreathed-embroidery": 120,
+				  "silk": 120,
+				  "kingswood-oak": 120
+				},
+				"img": "item/season14/red-wreathed-royals/chest.png"
+			  },
+			  {
+				"name": "Silvered Belt",
+				"level": 15,
+				"materials": {
+				  "red-wreathed-embroidery": 120,
+				  "milk-of-the-poppy": 120,
+				  "leather-straps": 120
+				},
+				"img": "item/season14/red-wreathed-royals/pants.png"
+			  },
+			  {
+				"name": "Leather Boots",
+				"level": 15,
+				"materials": {
+				  "red-wreathed-embroidery": 120,
+				  "wildfire": 120,
+				  "weirwood": 120
+				},
+				"img": "item/season14/red-wreathed-royals/boots.png"
+			  },
+			  {
+				"name": "Silver Signet",
+				"level": 15,
+				"materials": {
+				  "red-wreathed-embroidery": 120,
+				  "goldenheart-wood": 120,
+				  "hide": 120
+				},
+				"img": "item/season14/red-wreathed-royals/ring.png"
+			  },
+			  {
+				"name": "Valyrian Sword",
+				"level": 15,
+				"materials": {
+				  "red-wreathed-embroidery": 120,
+				  "copper-bar": 120,
+				  "ironwood": 120
+				},
+				"img": "item/season14/red-wreathed-royals/weapon.png"
+			  },
+			  {
+				"name": "Dragonwing Helm",
+				"level": 20,
+				"materials": {
+				  "red-wreathed-embroidery": 400,
+				  "dragonglass": 400,
+				  "black-iron": 400,
+				  "silk": 400
+				},
+				"img": "item/season14/red-wreathed-royals/head.png"
+			  },
+			  {
+				"name": "Sigiled Doublet",
+				"level": 20,
+				"materials": {
+				  "red-wreathed-embroidery": 400,
+				  "silk": 400,
+				  "kingswood-oak": 400,
+				  "wildfire": 400
+				},
+				"img": "item/season14/red-wreathed-royals/chest.png"
+			  },
+			  {
+				"name": "Silvered Belt",
+				"level": 20,
+				"materials": {
+				  "red-wreathed-embroidery": 400,
+				  "milk-of-the-poppy": 400,
+				  "leather-straps": 400,
+				  "copper-bar": 400
+				},
+				"img": "item/season14/red-wreathed-royals/pants.png"
+			  },
+			  {
+				"name": "Leather Boots",
+				"level": 20,
+				"materials": {
+				  "red-wreathed-embroidery": 400,
+				  "wildfire": 400,
+				  "weirwood": 400,
+				  "milk-of-the-poppy": 400
+				},
+				"img": "item/season14/red-wreathed-royals/boots.png"
+			  },
+			  {
+				"name": "Silver Signet",
+				"level": 20,
+				"materials": {
+				  "red-wreathed-embroidery": 400,
+				  "goldenheart-wood": 400,
+				  "hide": 400,
+				  "dragonglass": 400
+				},
+				"img": "item/season14/red-wreathed-royals/ring.png"
+			  },
+			  {
+				"name": "Valyrian Sword",
+				"level": 20,
+				"materials": {
+				  "red-wreathed-embroidery": 400,
+				  "copper-bar": 400,
+				  "ironwood": 400,
+				  "goldenheart-wood": 400
+				},
+				"img": "item/season14/red-wreathed-royals/weapon.png"
+			  },
+			  {
+				"name": "Dragonwing Helm",
+				"level": 25,
+				"materials": {
+				  "red-wreathed-embroidery": 1200,
+				  "dragonglass": 1200,
+				  "black-iron": 1200,
+				  "silk": 1200
+				},
+				"img": "item/season14/red-wreathed-royals/head.png"
+			  },
+			  {
+				"name": "Sigiled Doublet",
+				"level": 25,
+				"materials": {
+				  "red-wreathed-embroidery": 1200,
+				  "silk": 1200,
+				  "kingswood-oak": 1200,
+				  "wildfire": 1200
+				},
+				"img": "item/season14/red-wreathed-royals/chest.png"
+			  },
+			  {
+				"name": "Silvered Belt",
+				"level": 25,
+				"materials": {
+				  "red-wreathed-embroidery": 1200,
+				  "milk-of-the-poppy": 1200,
+				  "leather-straps": 1200,
+				  "copper-bar": 1200
+				},
+				"img": "item/season14/red-wreathed-royals/pants.png"
+			  },
+			  {
+				"name": "Leather Boots",
+				"level": 25,
+				"materials": {
+				  "red-wreathed-embroidery": 1200,
+				  "wildfire": 1200,
+				  "weirwood": 1200,
+				  "milk-of-the-poppy": 1200
+				},
+				"img": "item/season14/red-wreathed-royals/boots.png"
+			  },
+			  {
+				"name": "Silver Signet",
+				"level": 25,
+				"materials": {
+				  "red-wreathed-embroidery": 1200,
+				  "goldenheart-wood": 1200,
+				  "hide": 1200,
+				  "dragonglass": 1200
+				},
+				"img": "item/season14/red-wreathed-royals/ring.png"
+			  },
+			  {
+				"name": "Valyrian Sword",
+				"level": 25,
+				"materials": {
+				  "red-wreathed-embroidery": 1200,
+				  "copper-bar": 1200,
+				  "ironwood": 1200,
+				  "goldenheart-wood": 1200
+				},
+				"img": "item/season14/red-wreathed-royals/weapon.png"
+			  }
+			]
+		},
+		{
 			"setName": "Free Folk's",
 			"setMat": "Stitched Pelt",
 			"products": [
